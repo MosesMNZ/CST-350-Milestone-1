@@ -1,0 +1,22 @@
+# Visual Studio local files
+.vs/
+
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+packages/
+
+# Third-party frontend libraries
+wwwroot/lib/
+
+# Visual Studio user-specific
+*.csproj.user
